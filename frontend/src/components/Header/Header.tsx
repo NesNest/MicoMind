@@ -15,21 +15,30 @@ export default function Header() {
         <h1>MicoMind</h1>
       </div>
 
-      <h1>{user?.name || "Guest"}</h1>
+      <h1>{user?.name ? "Bienvenido " + user.name : "Guest"}</h1>
 
-      <div className={styles.navbuttons}>
-        <Button variant="mcm-signin">Sign In</Button>
-
-        <LinkButton to="/login">Login</LinkButton>
-      </div>
+      {!user ? (
+        <div className={styles.navbuttons}>
+          <Button variant="mcm-signin">Sign In</Button>
+          <LinkButton to="/login">Login</LinkButton>
+        </div>
+      ) : (
+        <LinkButton to="/projects">Proyectos</LinkButton>
+      )}
 
       <button className={styles.burger} onClick={() => setIsOpen(!isOpen)}>
         ☰
       </button>
 
       <div className={`${styles.mobileMenu} ${isOpen ? styles.open : ""}`}>
-        <Button variant="mcm-signin">Sign In</Button>
-        <LinkButton to="/login">Login</LinkButton>
+        {!user ? (
+          <>
+            <Button variant="mcm-signin">Sign In</Button>
+            <LinkButton to="/login">Login</LinkButton>
+          </>
+        ) : (
+          <LinkButton to="/projects">Proyectos</LinkButton>
+        )}
       </div>
     </header>
   );

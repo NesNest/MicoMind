@@ -1,4 +1,4 @@
-@use "../styles/mixins" as *;
+@use "../../styles/mixins" as *;
 .auth-layout {
   @include flex-center();
   padding-top: 4rem;
