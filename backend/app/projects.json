@@ -1,0 +1,63 @@
+{
+  "projects": [
+    {
+      "name": "API Demo",
+      "typeProject": "Académico",
+      "startDate": "2025-01-01T00:00:00",
+      "endDate": "2025-12-31T00:00:00",
+      "owner": {
+        "id": "107661253628715569735",
+        "email": "timedclient@gmail.com",
+        "name": "Néstor Guerrero"
+      },
+      "collaborators": [
+        {
+          "id": "200002222222222222222",
+          "email": "ana.codes@example.com",
+          "name": "Ana López"
+        }
+      ]
+    },
+    {
+      "name": "WebApp Personal",
+      "typeProject": "Personal",
+      "startDate": "2024-05-01T00:00:00",
+      "endDate": "2024-10-01T00:00:00",
+      "owner": {
+        "id": "107363044005293751549",
+        "email": "piolinvolador69@gmail.com",
+        "name": "piolin69"
+      },
+      "collaborators": [
+        {
+          "id": "107661253628715569735",
+          "email": "timedclient@gmail.com",
+          "name": "Néstor Guerrero"
+        }
+      ]
+    },
+    {
+      "name": "E-commerce Platform",
+      "typeProject": "Empresarial",
+      "startDate": "2026-02-01T00:00:00",
+      "endDate": "2026-08-01T00:00:00",
+      "owner": {
+        "id": "200001111111111111111",
+        "email": "carla.dev@example.com",
+        "name": "Carla Fernández"
+      },
+      "collaborators": [
+        {
+          "id": "200003333333333333333",
+          "email": "pedro.sys@example.com",
+          "name": "Pedro Martínez"
+        },
+        {
+          "id": "107661253628715569735",
+          "email": "timedclient@gmail.com",
+          "name": "Néstor Guerrero"
+        }
+      ]
+    }
+  ]
+}

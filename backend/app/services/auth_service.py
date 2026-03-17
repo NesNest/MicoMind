@@ -1,9 +1,11 @@
+from fastapi import Depends, HTTPException
+
 from app.auth import jwt
+from app.auth.jwt import create_jwt
+from app.auth.google import verify_google_token
+
 from app.models.user import User
 from app.repositories.user_repository import UserRepository
-from app.auth.google import verify_google_token
-from app.auth.jwt import create_jwt
-from fastapi import Depends, HTTPException
 from app.infrastructure.security import decode_token
 
 
@@ -32,10 +34,12 @@ class AuthService:
 
     def _get_current_active_user(self, token: str) -> User: 
         try: 
+
             payload = decode_token(token) 
             user = self.user_repo.get_by_email(payload.get("email")) 
             if not user: 
                 raise HTTPException(status_code=404, detail="User not found") 
+
             return user 
     
         except jwt.ExpiredSignatureError: 

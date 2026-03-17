@@ -1,34 +1,44 @@
 {
-    "users": {
-        "angel": {
-            "username": "edgy",
-            "email": "edgy@angel.com"
-        },
-        "luis": {
-            "username": "luistonto",
-            "email": "luis@angel.com"
-        },
-        "test@example.com": {
-            "id": "1234567890",
-            "email": "test@example.com",
-            "name": "Usuario Prueba",
-            "picture": "https://example.com/foto.png"
-        },
-        "timedclient@gmail.com": {
-            "id": "107661253628715569735",
-            "email": "timedclient@gmail.com",
-            "name": "N\u00e9stor Guerrero",
-            "picture": "https://lh3.googleusercontent.com/a/ACg8ocI2xp7NR9rMXOstqCUhB5NNz1gfZvNWT6-2XJSRVaXby74lpZGFNQ=s96-c",
-            "isActive": true,
-            "isSuperuser": false
-        },
-        "piolinvolador69@gmail.com": {
-            "id": "107363044005293751549",
-            "email": "piolinvolador69@gmail.com",
-            "name": "piolin69",
-            "picture": "https://lh3.googleusercontent.com/a/ACg8ocInMUStIXCNNdasi_sijSEWaWvJpQipI7ekUYV56P1CBh6GZg=s96-c",
-            "isActive": true,
-            "isSuperuser": false
-        }
+  "users": {
+    "timedclient@gmail.com": {
+      "id": "107661253628715569735",
+      "email": "timedclient@gmail.com",
+      "name": "N\u00e9stor Guerrero",
+      "picture": "https://lh3.googleusercontent.com/a/ACg8ocI2xp7NR9rMXOstqCUhB5NNz1gfZvNWT6-2XJSRVaXby74lpZGFNQ=s96-c",
+      "isActive": true,
+      "isSuperuser": false
+    },
+    "piolinvolador69@gmail.com": {
+      "id": "107363044005293751549",
+      "email": "piolinvolador69@gmail.com",
+      "name": "piolin69",
+      "picture": "https://lh3.googleusercontent.com/a/ACg8ocInMUStIXCNNdasi_sijSEWaWvJpQipI7ekUYV56P1CBh6GZg=s96-c",
+      "isActive": true,
+      "isSuperuser": false
+    },
+    "carla.dev@example.com": {
+      "id": "200001111111111111111",
+      "email": "carla.dev@example.com",
+      "name": "Carla Fernández",
+      "picture": "https://example.com/images/carla.png",
+      "isActive": true,
+      "isSuperuser": false
+    },
+    "ana.codes@example.com": {
+      "id": "200002222222222222222",
+      "email": "ana.codes@example.com",
+      "name": "Ana López",
+      "picture": "https://example.com/images/ana.png",
+      "isActive": true,
+      "isSuperuser": false
+    },
+    "pedro.sys@example.com": {
+      "id": "200003333333333333333",
+      "email": "pedro.sys@example.com",
+      "name": "Pedro Martínez",
+      "picture": "https://example.com/images/pedro.png",
+      "isActive": true,
+      "isSuperuser": true
     }
+  }
 }

@@ -6,10 +6,13 @@
   font-family: Arial, sans-serif;
 
   &__sidebar {
+    box-shadow: 10px 5px 5px 0px rgba(0, 0, 0, 0.2);
+    z-index: 10;
     background-color: $mcm-color-primary;
-    color: $mcm-color-background;
     width: 220px;
+    color: $mcm-color-background;
     padding: 1rem;
+    // box-shadow: $mcm-shadow;
 
     h2 {
       margin-bottom: 1rem;
@@ -20,7 +23,6 @@
       padding: 0;
 
       li {
-        // padding: 0.5rem 0;
         cursor: pointer;
         padding: 0.5rem;
 
@@ -31,9 +33,8 @@
         }
         &:hover {
           margin: 0.2rem;
-          background-color: rgba(255, 255, 255, 0.1);
-          border: 1px solid #ccc;
-          border-radius: 5px;
+          border: 2px solid #ccc;
+          border-radius: 9px;
         }
       }
     }
@@ -64,26 +65,24 @@
         text-align: right;
       }
       &__document-table {
-        // border-collapse: separate;
-        border-spacing: 0 10px;
-        background-color: red;
-
-        &__title {
-          color: grey;
-        }
-        // margin: 2rem;
+        border-collapse: separate;
+        border-spacing: 0 20px;
         width: 100%;
         margin-bottom: 1rem;
-        background-color: $mcm-color-quaternary;
 
         border-radius: 6px;
         overflow: hidden;
 
+        &__title {
+          color: grey;
+        }
+
         th,
         td {
           padding: 0.75rem;
-          text-align: left;
+          text-align: center;
           border-bottom: 1px solid #ddd;
+          background-color: $mcm-color-quaternary;
         }
         th {
           background-color: #eee;
